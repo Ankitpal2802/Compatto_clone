@@ -1,0 +1,975 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- Correct order -->
+    <link href="https://cdn.jsdelivr.net" rel="stylesheet">
+    <link href="path/to/your/custom.css" rel="stylesheet">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+
+<body>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Inter Tight", Sans-serif;
+        }
+
+
+
+        body {
+            background-color: #f9f7f3;
+            padding-top: 20px;
+            position: relative;
+
+        }
+
+        .manu-bar {
+            position: relative;
+            z-index: 1;
+            max-width: 99vw;
+            border-radius: 50px;
+            background-color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 4px 55px;
+            height: 82px;
+        }
+
+        .navbar-div1 {
+            padding: 10px;
+        }
+
+        .navbar1 ul li a {
+            text-decoration: none;
+            color: #000;
+            font-family: "Inter Tight", Sans-serif;
+        }
+
+        .navbar1 ul li {
+            list-style: none;
+            margin: 5px;
+            font-size: .86rem !important;
+            font-weight: lighter !important;
+        }
+
+        .navbar1 ul {
+            min-width: 100px;
+            display: flex;
+            align-items: center;
+            gap: 25px;
+            margin-bottom: 0;
+        }
+
+        .icon {
+            width: 300px;
+            padding: 10px;
+            display: flex;
+            align-items: center;
+        }
+
+        .btn-contact {
+            padding: 15px 27px;
+            background: #a88a67;
+            border-radius: 6px;
+            font: 16px sans-serif;
+            margin-left: 100px;
+            border-color: #a88a67;
+            text-align: center;
+            color: #ffffff;
+            font-family: "Inter Tight", Sans-serif;
+            text-decoration: none;
+
+
+        }
+
+        .contact {
+            width: 300px;
+            padding: 10px 10px 10px 30px;
+            height: 68px;
+            display: flex;
+            align-items: center;
+
+
+        }
+
+        .slide1 {
+            background-image: linear-gradient(rgba(0, 0, 0, 0.349), rgba(0, 0, 0, 0.349)), url(https://compatto.gr/wp-content/uploads/2024/04/compatto-slider-2-1.jpg);
+            position: relative;
+            background-blend-mode: darken;
+            top: 0px;
+            left: 1px;
+            width: 95vw;
+            height: 131vh;
+            background-repeat: no-repeat;
+            background-position: center;
+            border-radius: 30px;
+            margin: auto;
+            display: flex;
+            background-size: cover;
+            align-items: end;
+            padding: 0px 38px 52px;
+        }
+
+        .slider-txt {
+            width: 800px;
+            max-height: 100;
+            font-size: 59px;
+            font-weight: 500px;
+            color: #ffffff;
+        }
+
+        .bg-container {
+            display: grid;
+            grid-template-columns: 99vw;
+            grid-template-areas: "A A A A  A A A A  A A A A ";
+        }
+
+        .card-text {
+            color: #2e221c;
+            min-width: 356px;
+            font-size: 16px;
+        }
+
+        .side-txt-with-btn {
+            width: 388px;
+
+            font-family: "Inter Tight", Sans-serif;
+            font-size: 18px;
+            color: #ffff;
+            padding: 10px;
+            line-height: 25px;
+            font-weight: lighter;
+
+        }
+
+        .slide-main {
+            display: flex;
+            justify-content: space-between;
+            width: 90vw;
+            max-height: 200px;
+        }
+
+        .button1 {
+            padding: 15px 25px;
+            font-size: 0.75rem;
+            color: #A88A67;
+            font-weight: bold;
+            border: solid 1px rgb(224, 216, 200);
+            border-radius: 8px;
+            margin-top: 30px;
+        }
+
+        h2 span {
+            color: #A88A67;
+        }
+
+        .our-company-numbers {
+
+
+
+            background-image: linear-gradient(158deg, #a88a67 35%, #6a5142 83%);
+            border-radius: 25px;
+            padding: 27px;
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            grid-template-rows: repeat(3, 1fr);
+            color: #ffffff;
+            font-size: 15px;
+
+
+        }
+
+
+        .company-statics {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            grid-row: 3/4;
+            grid-column: 1/3;
+        }
+
+        @media screen and (max-width:576px) {
+            .our-company-numbers {
+                grid-template-columns: 100vw;
+            }
+        }
+
+        .sub-label {
+            font-size: 19px;
+
+        }
+
+        .inside-sub {
+            font-size: 70px;
+        }
+
+        .years-expi {
+            padding-top: 35px;
+        }
+
+        .sub-years {
+            font-size: 33px;
+        }
+
+        .card-main-container {
+            grid-area: A;
+
+            padding-left: 10px;
+            display: grid;
+            grid-template-columns: 460px auto;
+            position: relative;
+            gap: 15px;
+            max-width: 97vw;
+            height: 430px;
+            grid-template-rows: 350px;
+            margin: 80px 0px 0px 0px;
+
+        }
+
+        .who-we-are-card {
+            background-color: #6a5142;
+            border-radius: 25px;
+
+
+        }
+
+        .card-title span {
+            color: #A88A67;
+        }
+
+        .rtc {
+            background-color: #efebe2;
+
+
+        }
+
+        .sticky-cards {
+            gap: 20px;
+            padding-left: 30px;
+
+        }
+
+        .s-cards {
+
+            box-shadow: 0px 7px 7px 2px lightgrey;
+            overflow: hidden;
+            border-radius: 20px;
+            border: 2px solid #efebe2 ;
+            display: flex;
+            flex-direction: row;
+            /* display: grid;
+            grid-template-columns: 50% 50%; */
+            width: 95%;
+            margin: 20px;
+            min-height: 550px;
+            background-color: #fff;
+
+        }
+        .s-card1{
+            position: sticky;
+            top: 50px;
+            z-index: 1;
+
+        }
+        .s-card2{
+            position: sticky;
+            top: 60px;
+            z-index: 1;
+
+        }
+        .s-card3{
+            position: sticky;
+            top: 70px;
+            z-index: 1;
+
+        }
+        .s-card4{
+            position: sticky;
+            top: 80px;
+            z-index: 1;
+
+        }
+        .s-card5{
+            position: sticky;
+            top: 90px;
+            z-index: 1;
+
+        }
+
+
+        .no-str p {
+            background-color: #E0D8C8;
+            width: 140px;
+            padding: 5px 10px;
+            font-size: 13px;
+            color: #6a5142;
+        }
+        .containt{
+            width: 512px;
+            gap: 15px;
+            display: flex;
+            flex-direction: column;
+        }
+        .con {
+            padding: 54px 72px 72px;
+            width: 656px;
+            gap: 50px;
+            display: flex;
+            flex-direction: column;
+
+        }
+        .btn2{
+            padding: 11px 27px;
+            color: #efebe2;
+            font-size: 16x;
+            border: none;
+            border-radius: 11px;
+            background-color:#a88a67;
+            width: 26%;
+        }
+        .para-s{
+            font-size: 19px;
+            font-weight: lighter !important ;
+            width: 84%;
+        }
+
+
+        .img1 {
+            justify-self: flex-end;
+        }
+
+        .container-cards {
+            max-width: 97vw;
+            padding: 15px;
+            gap: 15px;
+            height: 550px;
+            grid-template-rows: 50% 50%;
+            grid-template-columns: 35% 35% 30%;
+            /* grid-template-areas: "A A A A B B B B C C C C "
+                                 "D D D D D D D D C C C C"; */
+        }
+
+        .logo {
+            position: relative;
+            bottom: 0;
+
+        }
+
+        .c1 {
+            /* grid-area: A; */
+            grid-column: 1/2;
+            display: flex;
+            padding: 17px 30px 0px 30px;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background-color: transparent;
+            background-image: linear-gradient(180deg, #efebe2 0%, #e0d8c8 100%);
+        }
+
+        .c2 {
+            grid-column: 2/3;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background-color: transparent;
+            background-image: linear-gradient(180deg, #efebe2 0%, #e0d8c8 100%);
+
+            /* grid-area: B */
+        }
+
+        .c2 p {
+            width: 304px;
+        }
+
+        .cards p {
+            text-align: center;
+        }
+
+        .c3 {
+
+            padding: 0;
+            grid-column: 3/4;
+            grid-row: 1/3;
+            background-image: linear-gradient(#a88a67, #6a5142, #2e221c);
+            /* grid-area: C */
+
+        }
+
+        .imgs {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 70px 60px 30px 60px;
+            background-color: #2E221C6B;
+            box-sizing: border-box;
+            margin: 0;
+            color: #e0d8c8;
+            background-image: url(https://compatto.gr/wp-content/uploads/2024/04/zero-bg.svg);
+            background-position: top center;
+            --background-overlay: '';
+            background-repeat: no-repeat;
+            background-size: contain;
+        }
+
+        .imgs h2 {
+            font-size: 2.13rem;
+        }
+
+        .imgs div {
+            display: grid;
+            margin-top: 80px;
+            text-align: justify;
+        }
+
+        .imgs div p {
+            text-align: left;
+        }
+
+        .c4 {
+            color: #efebe2;
+            background-image: linear-gradient(180deg, #2E221C24 25%, #2E221CD9 89%);
+            grid-column: 1/3;
+            background-image: url(https://compatto.gr/wp-content/uploads/2024/04/compatto-bespoke-designs.jpg);
+            background-position: 0 82%;
+            background-size: cover;
+            font-size: 18px;
+            font-weight: lighter;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: end;
+
+            /* grid-area: D */
+        }
+
+        .c4 p {
+            width: 600px;
+        }
+
+        .h2 {
+            font-size: 3.125rem;
+        }
+
+        .marquee {
+            display: flex;
+            flex-direction: row;
+            width: 100%;
+            padding: 22px 0px;
+
+            display: flex;
+            /* margin: 50px auto; */
+            overflow-x: auto;
+
+
+        }
+
+        .marquee::-webkit-scrollbar {
+            display: none;
+        }
+
+        .marquee__group {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 1em;
+            margin-right: 1em;
+            animation: scrol 20s infinite linear;
+        }
+
+        @keyframes scrol {
+            from {
+                translate: 0;
+            }
+
+            to {
+                translate: -100%;
+            }
+
+        }
+
+        .marquee__group span {
+            font-size: 92px;
+            color: #E0D8C8;
+            margin: 0px 30px;
+            font-weight: 400;
+            white-space: nowrap;
+            font-family: 'Inter Tight', sans-serif !important;
+        }
+
+        .lst-card {
+            padding: 70px;
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: center;
+            font-size: 20px;
+            color: #E0D8C8;
+            border-radius: 25px;
+            margin: 1px;
+            min-width: 97vw;
+            height: 452px;
+            background-image: linear-gradient(133deg, #2e221c 40%, #6a5142);
+        }
+
+        .lst-card h2 {
+            padding: 50px;
+            font-size: 52px;
+        }
+        .foot{
+            width: 99vw;
+            background-color: #efebe2;
+            padding: 41px 68px 14px;
+            margin: 13px 0px 5px;
+            display: flex;
+            flex-direction: row;
+            border: none;
+            border-radius: 25px;
+
+        }
+        .foot-con{
+            width: 60%;
+            
+
+
+        }
+        .foot-lists ul li a .icon2{
+            font-size: 17px;
+            
+        }
+        .foot-lists ul li a .icon2 svg{
+            width: 14px;
+            height: 14px;
+            fill: #2E221C;
+
+        }
+        .foot-lists ul li a{
+            text-decoration: none !important;
+            font-size: 14px;
+            color: #2E221C;
+        }
+        
+        .foot-inner{
+            width: 300px;
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+            
+        }
+       .foot-lists ul li{
+        padding-bottom: 7.5px;
+        margin-top: 7.5px;
+       }
+       
+        .foot-con img{
+            width: 300px;
+            display: inline-block;
+    vertical-align: middle;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+    height: auto;
+    max-width: 100%;
+}
+.foot-inner input{
+    padding: 8px 16px;
+    color: #a88a67;
+}
+        .foot-btn{
+            border: none;
+            color: #E0D8C8;
+            background-color: #a88a67;
+            padding: 10px 22px;
+            font-size: 16px;
+        }
+    </style>
+    </head>
+
+    <body>
+        <div class="position-relative m-auto w-100">
+            <header>
+                <div class="head">
+                    <div class="manu-bar w-100">
+                        <div class="icon">
+                            <img src="https://compatto.gr/wp-content/uploads/2024/04/compatto-logo.svg"
+                                alt="compatto-icon">
+                        </div>
+                        <div class="navbar-div1">
+                            <nav class="navbar1">
+                                <ul>
+                                    <li><a href="#">Who we are</a></li>
+                                    <li><a href="#">Our Services</a></li>
+                                    <li><a href="#">Find your style</a></li>
+                                    <li><a href="#">Our Projects</a></li>
+                                    <li><a href="#">Blog</a></li>
+                                </ul>
+                            </nav>
+                        </div>
+                        <div class="contact"><a class="btn-contact">Contact Us</a></div>
+
+                    </div>
+
+                </div>
+            </header>
+
+            <div class="slide1">
+                <!-- <img src="https://compatto.gr/wp-content/uploads/2024/04/compatto-slider-2-1.jpg" alt=""> -->
+                <div class="slide-main">
+
+                    <div class="slider-txt">
+                        <span>Bringing Simplicity</span>
+                        <br><span>In The Furnishing Market</span>
+
+                    </div>
+                    <div class="side-txt-with-btn">
+                        <span>Compatto simplifies the complex process of furnishing all-inclusive, boutique & high-end
+                            hotels, and luxury residences in Greece.</span><br>
+                        <button class="button1">Start Your Furnishing Journey</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="bg-container w-100">
+            <div class="card-main-container ">
+                <div class="our-company-numbers card1 rounded-4 row-3  ">
+                    <p>OUR COMPANY <br>IN NUMBERS</p>
+                    <div class="company-statics">
+                        <div class="suppliers-count">
+                            <div class="inside-sub">150+</div>
+                            <div class="sub-label">Furniture Suppliers</div>
+                        </div>
+                        <div class="years-expi">
+                            <div class="sub-years">
+                                15+
+                            </div>
+                            <div class="sub-titel">
+                                Years of Industry <br>Experience
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+                <!-- <div class = "who-we-are-card" > 
+                <img src="https://compatto.gr/wp-content/uploads/2024/04/who-we-are.jpg" alt="">
+                
+            </div> -->
+                <div class="card rounded-4 row p-0 rtc ms-1 border-0 ">
+                    <!-- <div class="row-cols-2 rtc "> -->
+
+                    <div class="col-md-6 ">
+                        <div class="card-body pt-4">
+                            <h5 class="card-title fs-2  ">Who <span>We</span> Are</h5>
+                            <p class="card-text  fw-light">At Compatto, we understand the challenges of creating
+                                exceptional
+                                spaces
+                                that blend elegance, quality, and functionality.
+                                <br><br>
+                                As Greece’s premier furniture solutions provider, we’ve made it our mission to simplify
+                                the
+                                furnishing process, ensuring that every project is executed flawlessly from initial
+                                consultation to final installation.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 h-100 pe-0   ">
+                        <img src="https://compatto.gr/wp-content/uploads/2024/04/who-we-are.jpg"
+                            class="img-fluid h-100 rounded-end-4 w-100" alt="...">
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+        <div class="container m-0 p-0  ">
+
+            <h2 class="h2">How We <span>Simplify</span> <br>
+                Your Furnishing Experience</h2>
+        </div>
+        <section class="sticky-cards d-grid row-5  w-100 h-100 ">
+            <div class="s-cards s-card1  ">
+
+                <div class=" h-100  con">
+                    <div class="fs-1 "><svg xmlns="http://www.w3.org/2000/svg" width="28" height="74"
+                            viewBox="0 0 28 74" fill="none">
+                            <path
+                                d="M27.0137 0.935913V73.6898H18.4199V10.2133H17.9316L0.255859 22.0297V13.0453L18.4199 0.935913H27.0137Z"
+                                fill="url(#paint0_linear_117_371)"></path>
+                            <defs>
+                                <linearGradient id="paint0_linear_117_371" x1="26.4121" y1="-23.3102" x2="26.4121"
+                                    y2="87.6065" gradientUnits="userSpaceOnUse">
+                                    <stop stop-color="#FCF6EA"></stop>
+                                    <stop offset="1" stop-color="#E0D8C8"></stop>
+                                </linearGradient>
+                            </defs>
+                        </svg></div>
+                    <div class="containt">
+                        <div class="no-str ">
+                            <p class="rounded-5 mb-0 border">No Strings Attached</p>
+                        </div>
+
+                        <h2 class="fs-1">Understanding Your <br><span>Vision</span></h2>
+                        <p class="mb-0  para-s">We gain a deep understanding of your unique requirements, preferences, and budget, providing
+                            expert guidance based on our industry knowledge.</p>
+                        <button class="btn2 ">Load more</button>
+                    </div>
+                </div>
+
+                <div class="img1">
+                    <img src="https://compatto.gr/wp-content/uploads/2024/04/understanding-your-vision.jpg" alt=""
+                        class="w-100 h-100 rounded-4 ">
+                </div>
+            </div>
+            <div class="s-cards s-card2">
+                 <div class=" h-100  con">
+                    <div class="fs-1 "><svg xmlns="http://www.w3.org/2000/svg" width="46" height="75" viewBox="0 0 46 75" fill="none"><path d="M0.0878906 74.6898V68.3422L24.1113 41.975C26.9108 38.9151 29.2057 36.2458 30.9961 33.9672C32.819 31.6885 34.1699 29.5401 35.0488 27.5219C35.9603 25.5036 36.416 23.3877 36.416 21.1742C36.416 18.6026 35.7975 16.389 34.5605 14.5336C33.3561 12.6455 31.7122 11.197 29.6289 10.1879C27.5456 9.17875 25.1855 8.67419 22.5488 8.67419C19.7493 8.67419 17.3079 9.24386 15.2246 10.3832C13.1738 11.5225 11.5788 13.1338 10.4395 15.2172C9.33268 17.2679 8.7793 19.6768 8.7793 22.4437H0.380859C0.380859 18.1794 1.35742 14.4359 3.31055 11.2133C5.29622 7.9906 7.98177 5.48409 11.3672 3.69373C14.7852 1.87081 18.61 0.959351 22.8418 0.959351C27.1061 0.959351 30.8822 1.87081 34.1699 3.69373C37.4577 5.48409 40.0293 7.90922 41.8848 10.9691C43.7728 13.9965 44.7168 17.3982 44.7168 21.1742C44.7168 23.8435 44.2285 26.4476 43.252 28.9867C42.3079 31.4932 40.6478 34.309 38.2715 37.434C35.9277 40.559 32.6725 44.3513 28.5059 48.8109L12.1973 66.2914V66.8773H45.9863V74.6898H0.0878906Z" fill="url(#paint0_linear_117_377)"></path><defs><linearGradient id="paint0_linear_117_377" x1="23.4121" y1="-22.3102" x2="23.4121" y2="88.6065" gradientUnits="userSpaceOnUse"><stop stop-color="#FCF6EA"></stop><stop offset="1" stop-color="#E0D8C8"></stop></linearGradient></defs></svg></div>
+                    <div class="containt">
+                        <div class="no-str ">
+                            <p class="rounded-5 mb-0 border">No Strings Attached</p>
+                        </div>
+
+                        <h2 class="fs-1">Understanding Your <br><span>Vision</span></h2>
+                        <p class="mb-0  para-s">We gain a deep understanding of your unique requirements, preferences, and budget, providing
+                            expert guidance based on our industry knowledge.</p>
+                        <button class="btn2 ">Load more</button>
+                    </div>
+                </div>
+                <div class="img1">
+                
+                <img src="https://compatto.gr/wp-content/uploads/2024/04/thorough-research.jpg" alt=""
+                    class="w-100 h-100  rounded-4">
+                </div>
+            </div>
+            <div class="s-cards s-card3">
+                 <div class=" h-100  con">
+                    <div class="fs-1 "><svg xmlns="http://www.w3.org/2000/svg" width="50" height="76" viewBox="0 0 50 76" fill="none"><path d="M24.6973 75.6664C19.9772 75.6664 15.7943 74.8689 12.1484 73.2739C8.5026 71.6788 5.60547 69.449 3.45703 66.5844C1.30859 63.6873 0.152995 60.3344 -0.00976562 56.5258H8.87695C9.07227 58.8696 9.86979 60.8878 11.2695 62.5805C12.7018 64.2732 14.5573 65.5753 16.8359 66.4868C19.1471 67.3982 21.7025 67.8539 24.502 67.8539C27.627 67.8539 30.3939 67.3168 32.8027 66.2426C35.2441 65.1358 37.1484 63.6222 38.5156 61.7016C39.9154 59.7485 40.6152 57.5024 40.6152 54.9633C40.6152 52.2615 39.9479 49.8852 38.6133 47.8344C37.2786 45.7836 35.3255 44.1886 32.7539 43.0493C30.2148 41.8774 27.1061 41.2914 23.4277 41.2914H17.5684V33.4789H23.4277C26.2923 33.4789 28.8151 32.9581 30.9961 31.9164C33.1771 30.8748 34.8861 29.4099 36.123 27.5219C37.36 25.6339 37.9785 23.4203 37.9785 20.8813C37.9785 18.4073 37.4414 16.2589 36.3672 14.436C35.293 12.6131 33.763 11.197 31.7773 10.1879C29.8242 9.17881 27.4967 8.67426 24.7949 8.67426C22.2884 8.67426 19.9284 9.12998 17.7148 10.0414C15.5013 10.9529 13.6947 12.255 12.2949 13.9477C10.8952 15.6404 10.1465 17.6912 10.0488 20.1H1.55273C1.68294 16.2914 2.82227 12.9549 4.9707 10.0903C7.11914 7.22569 9.9349 4.99587 13.418 3.40082C16.9336 1.77321 20.791 0.959412 24.9902 0.959412C29.4824 0.959412 33.3398 1.87087 36.5625 3.69379C39.7852 5.48415 42.2591 7.86045 43.9844 10.8227C45.7096 13.7849 46.5723 16.975 46.5723 20.393C46.5723 24.5271 45.498 28.0265 43.3496 30.8911C41.2337 33.7556 38.3366 35.7576 34.6582 36.8969V37.4828C39.2155 38.2315 42.7799 40.1847 45.3516 43.3422C47.9232 46.4672 49.209 50.3409 49.209 54.9633C49.209 58.9021 48.1348 62.434 45.9863 65.559C43.8704 68.684 40.957 71.158 37.2461 72.9809C33.5677 74.7713 29.3848 75.6664 24.6973 75.6664Z" fill="url(#paint0_linear_117_383)"></path><defs><linearGradient id="paint0_linear_117_383" x1="23.4121" y1="-22.3101" x2="23.4121" y2="88.6066" gradientUnits="userSpaceOnUse"><stop stop-color="#FCF6EA"></stop><stop offset="1" stop-color="#E0D8C8"></stop></linearGradient></defs></svg></div>
+                    <div class="containt">
+                        <div class="no-str ">
+                            <p class="rounded-5 mb-0 border">No Strings Attached</p>
+                        </div>
+
+                        <h2 class="fs-1">Understanding Your <br><span>Vision</span></h2>
+                        <p class="mb-0  para-s">We gain a deep understanding of your unique requirements, preferences, and budget, providing
+                            expert guidance based on our industry knowledge.</p>
+                        <button class="btn2 ">Load more</button>
+                    </div>
+                </div>
+                <div class="img1">
+                <img src="https://compatto.gr/wp-content/uploads/2024/04/tailored-proposal-reversed-1.jpg" alt=""
+                    class="w-100 h-100 rounded-4">
+                </div>
+            </div>
+            <div class="s-cards s-card4">
+                 <div class=" h-100  con">
+                    <div class="fs-1 "><svg xmlns="http://www.w3.org/2000/svg" width="53" height="74" viewBox="0 0 53 74" fill="none"><path d="M0.427734 58.7485V51.5219L32.3613 0.935951H37.6348V12.1664H34.0215L9.90039 50.35V50.936H52.9668V58.7485H0.427734ZM34.6074 73.6899V56.6V53.182V0.935951H43.0059V73.6899H34.6074Z" fill="url(#paint0_linear_117_389)"></path><defs><linearGradient id="paint0_linear_117_389" x1="25.4121" y1="-23.3101" x2="25.4121" y2="87.6065" gradientUnits="userSpaceOnUse"><stop stop-color="#FCF6EA"></stop><stop offset="1" stop-color="#E0D8C8"></stop></linearGradient></defs></svg></div>
+                    <div class="containt">
+                        <div class="no-str ">
+                            <p class="rounded-5 mb-0 border">No Strings Attached</p>
+                        </div>
+
+                        <h2 class="fs-1">Understanding Your <br><span>Vision</span></h2>
+                        <p class="mb-0  para-s">We gain a deep understanding of your unique requirements, preferences, and budget, providing
+                            expert guidance based on our industry knowledge.</p>
+                        <button class="btn2 ">Load more</button>
+                    </div>
+                </div>
+                <div class="img1">
+                <img src="	https://compatto.gr/wp-content/uploads/2024/06/melticulous-execution.jpg" alt=""
+                    class="w-100 h-100 rounded-4">
+                </div>
+            </div>
+            <div class="s-cards s-card5">
+                 <div class=" h-100  con">
+                    <div class="fs-1 "><svg xmlns="http://www.w3.org/2000/svg" width="47" height="75" viewBox="0 0 47 75" fill="none"><path d="M22.8857 74.2277C18.7191 74.2277 14.9593 73.4139 11.6064 71.7863C8.28613 70.1261 5.61686 67.8475 3.59863 64.9503C1.5804 62.0532 0.489909 58.7654 0.327148 55.087H8.82324C9.14876 58.3422 10.6299 61.0441 13.2666 63.1925C15.9359 65.3409 19.1423 66.4152 22.8857 66.4152C25.8805 66.4152 28.5335 65.7153 30.8447 64.3156C33.1559 62.9158 34.9788 60.9952 36.3135 58.5538C37.6481 56.1124 38.3154 53.3292 38.3154 50.2042C38.3154 47.0467 37.6156 44.2146 36.2158 41.7081C34.8486 39.2016 32.9606 37.2322 30.5518 35.7999C28.1429 34.3351 25.3923 33.6027 22.2998 33.6027C20.0537 33.6027 17.7588 33.9607 15.415 34.6769C13.1038 35.3605 11.1995 36.2394 9.70215 37.3136L1.40137 36.337L5.7959 0.497192H43.5889V8.30969H13.2178L10.6787 29.7941H11.0693C12.5667 28.5896 14.4385 27.6131 16.6846 26.8644C18.9307 26.0831 21.2907 25.6925 23.7646 25.6925C28.2243 25.6925 32.1956 26.7504 35.6787 28.8663C39.1618 30.9822 41.8962 33.8794 43.8818 37.5577C45.9001 41.2036 46.9092 45.3865 46.9092 50.1066C46.9092 54.729 45.8675 58.8631 43.7842 62.5089C41.7008 66.1547 38.8525 69.0193 35.2393 71.1027C31.626 73.186 27.5081 74.2277 22.8857 74.2277Z" fill="url(#paint0_linear_198_3071)"></path><defs><linearGradient id="paint0_linear_198_3071" x1="23.4561" y1="-23.7489" x2="23.4561" y2="87.1678" gradientUnits="userSpaceOnUse"><stop stop-color="#FCF6EA"></stop><stop offset="1" stop-color="#E0D8C8"></stop></linearGradient></defs></svg></div>
+                    <div class="containt">
+                        <div class="no-str ">
+                            <p class="rounded-5 mb-0 border">No Strings Attached</p>
+                        </div>
+
+                        <h2 class="fs-1">Understanding Your <br><span>Vision</span></h2>
+                        <p class="mb-0  para-s">We gain a deep understanding of your unique requirements, preferences, and budget, providing
+                            expert guidance based on our industry knowledge.</p>
+                        <button class="btn2 ">Load more</button>
+                    </div>
+                </div>
+                 <div class="img1">
+                <img src="https://compatto.gr/wp-content/uploads/2024/04/transformed-space.jpg" alt=""
+                    class="w-100 h-100 rounded-4">
+                </div>
+            </div>
+
+
+
+
+
+        </section>
+        <div class="container m-0 p-0  ">
+
+            <h2 class="h2">Why <span>Choose</span> Compatto</h2>
+        </div>
+        <section>
+            <div class="container-cards d-grid    ">
+                <div class="cards c1   rounded-4">
+                    <h3 class="sub-head fs-5 mt-3">End-to-End Solutions</h3>
+                    <p class=" para pt-1 ">We manage every aspect of your furnishing <br>
+                        project, saving you time and resources.</p>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="144" height="125" viewBox="0 0 144 101" fill="none">
+                        <path fill-rule="evenodd" clip-rule="evenodd"
+                            d="M137.677 90.1763C137.677 90.6255 137.179 91.0747 137.179 91.9732C122.248 114.435 106.82 128.811 68.9956 129.71C66.0095 129.71 63.521 129.26 61.0326 128.811H64.5164C65.5118 127.913 67.0049 127.014 68.0003 125.666C71.9818 122.072 117.272 100.06 137.677 90.1763ZM141.161 78.9452C140.663 80.7422 140.663 82.0899 140.165 83.8869C140.165 84.3361 139.668 84.7853 139.668 84.7853C131.207 89.2778 116.774 93.3209 113.29 95.1179C88.9032 107.697 83.9263 108.595 59.0418 118.478C55.0603 119.377 50.5811 122.971 46.5996 125.666C46.1019 125.666 46.1019 125.217 45.6042 125.217C45.1065 124.768 43.6134 124.768 43.1158 124.319C53.0696 119.377 67.0049 113.986 67.5026 113.537C83.4286 109.943 106.322 94.6687 118.267 91.0747C123.742 87.93 134.691 82.5391 141.161 78.9452ZM142.654 59.6278L143.151 65.9172V67.7142H142.654C142.156 67.7142 141.658 67.7142 141.658 68.1634C126.23 74.0035 106.322 80.7422 92.8848 87.4808C72.9772 97.8134 47.0973 105.45 26.1943 113.986C25.1989 113.537 23.7058 112.189 23.2082 111.291C32.1666 108.146 39.1342 103.654 47.595 102.755C68.0003 99.1611 85.9171 86.5823 101.346 81.1914C112.295 77.5975 133.198 64.1202 143.151 60.0771V59.6278H142.654ZM109.806 10.6604C110.304 11.5589 111.797 11.5589 112.792 12.9067L113.788 13.8051C114.783 14.2544 116.276 14.7036 117.272 16.0513C111.299 20.993 105.825 25.0362 99.8524 29.0794C91.8894 34.4703 82.931 38.9627 72.9772 45.2521C58.0465 55.5846 43.6135 67.2649 49.088 74.0035C56.0557 82.0899 108.811 58.2801 113.788 57.3816C116.774 56.4831 129.216 51.0922 139.668 46.1506C139.668 46.5998 139.668 46.5998 139.668 46.5998C140.663 48.3968 140.663 50.1937 141.658 51.9907C141.658 52.4399 142.156 52.4399 142.156 52.8892C123.244 60.9755 90.3963 72.2066 75.9633 77.5975C67.0049 80.7422 40.1296 91.0747 30.6735 91.9732C26.692 92.4225 24.2035 91.524 23.7058 90.1763C21.2174 85.2346 26.692 82.0899 27.1897 77.5975C27.6874 72.2066 20.7197 71.3081 30.1758 63.2217C44.1111 51.0922 86.9125 25.9347 109.806 10.6604ZM92.3871 3.47257C93.3824 3.92181 94.8755 4.37105 96.3686 5.26954C96.8663 5.26954 97.364 5.71878 98.3594 5.71878C91.3917 11.1097 80.9402 17.3991 79.4471 18.7468C58.5441 29.0794 37.1435 43.9043 16.7382 55.5846C9.77053 60.0771 1.30979 65.9172 1.30979 74.0035C1.30979 74.0035 1.30979 74.0035 1.30979 73.5543C0.812101 69.0619 0.812101 63.671 1.30979 59.6278C1.30979 59.1786 1.30979 57.8308 1.30979 57.3816C7.77976 52.4399 18.7289 47.4983 22.2128 46.1506C39.1342 37.615 52.5719 27.2824 68.9956 19.196C68.498 18.7468 83.4286 9.31271 92.3871 3.47257ZM83.4286 1.6756C83.9263 1.6756 84.424 1.6756 85.4194 2.12484C64.5164 2.12484 62.028 12.0082 44.1111 19.196C38.6366 21.8915 17.7336 34.4703 5.29132 41.6581C5.29132 41.2089 5.29132 41.2089 5.78901 40.7596C6.2867 39.8612 6.28669 38.5134 6.78438 37.615C15.7428 18.2976 43.1158 -0.121365 71.9818 0.327877C75.4656 0.777119 79.9448 1.22636 83.4286 1.6756ZM113.29 25.0362C110.304 27.2824 107.815 29.5286 105.327 30.8763C94.3778 38.5134 86.4148 42.1074 75.4656 48.846C72.4795 51.0922 55.0603 61.4248 58.0465 65.9172C63.0234 74.4528 107.815 52.4399 112.792 50.1937C116.276 47.9475 134.193 44.3536 122.248 43.9043C113.29 43.9043 91.8894 55.5846 78.4517 59.6278C72.9771 61.4248 68.9956 62.7725 67.5026 60.5263C67.0049 58.7293 70.9864 56.9324 75.4656 53.3384C84.9217 46.1506 97.364 39.4119 106.322 32.6733C107.318 31.7748 109.806 29.9778 111.299 29.0794C113.29 27.7316 113.29 26.8331 113.29 25.0362Z"
+                            fill="url(#paint0_linear_198_3090)"></path>
+                        <defs>
+                            <linearGradient id="paint0_linear_198_3090" x1="72.044" y1="0.319824" x2="72.044"
+                                y2="129.71" gradientUnits="userSpaceOnUse">
+                                <stop stop-color="#A88A67"></stop>
+                                <stop offset="1" stop-color="#362821"></stop>
+                            </linearGradient>
+                        </defs>
+                    </svg>
+                </div>
+                <div class="cards c2 p-3 border  rounded-4">
+                    <div class="elementor-widget-container"> <img loading="lazy" decoding="async" width="61" height="60"
+                            src="https://compatto.gr/wp-content/uploads/2024/04/eclipse.svg"
+                            class="attachment-full size-full wp-image-1399" alt=""></div>
+                    <h3 class="sub-head fs-5 mt-3">After-Sales Support</h3>
+                    <p>We are committed to providing ongoing support & after-sales service to address any future needs
+                        or concerns.</p>
+
+                </div>
+
+                <div class="cards c3 p-0 border  rounded-4 ">
+                    <div class="rounded-4 w-100 h-100 imgs">
+                        <h2> No Variety<br>Restrictions</h2>
+                        <p>We partner with any vendor meeting our quality standards, providing the broadest selection of
+                            furniture solutions to suit your needs and preferences.</p>
+                        <div>
+                            <h3 class="sub-head fs-5 ">Bespoke Furniture</h3>
+                            <p>We specialize in sourcing custom-made furniture pieces that perfectly match your unique
+                                vision and requirements.</p>
+                        </div>
+
+                    </div>
+
+                </div>
+                <div class="cards c4 p-3 border  rounded-4">
+                    <h3 class="fs-2">Superior Quality</h3>
+                    <p>Our partnerships with the best suppliers grant us access to the finest materials,
+                        craftsmanship, and quality
+                        control processes.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- <div>
+            <img src="https://compatto.gr/wp-content/uploads/2024/04/wood.png" alt="">
+            <h2>Fur</h2>
+        </div> -->
+        <div class="marquee">
+            <div class="marquee__group">
+                <span>Furnishing Made Simple.</span>
+                <span><img decoding="async" src="https://compatto.gr/wp-content/uploads/2024/04/wood.png"></span>
+                <span>Furnishing Made
+                    Simple.</span>
+                <span><img decoding="async" src="https://compatto.gr/wp-content/uploads/2024/04/wood.png"></span>
+            </div>
+            <div class="marquee__group" aria-hidden="true"> <span>Furnishing Made Simple.</span> <span><img
+                        decoding="async" src="https://compatto.gr/wp-content/uploads/2024/04/wood.png"></span>
+                <span>Furnishing Made Simple.</span> <span><img decoding="async"
+                        src="https://compatto.gr/wp-content/uploads/2024/04/wood.png"></span>
+            </div>
+        </div>
+
+        <section class="h-100">
+
+            <div class="lst-card">
+
+                <h2>Ready to Bring
+                    Your Vision to Life?</h2>
+
+                <div class="p-5">
+                    <p>Take the first step towards creating an extraordinary space. Partner with Compatto and experience
+                        the simplicity of furnishing done right.</p>
+                    <button class="button1">Transform Your Space</button>
+                </div>
+            </div>
+        </section>
+        <footer class="foot">
+
+<div class="foot-con">
+    <div class="foot-inner">
+    <img src="	https://compatto.gr/wp-content/uploads/2024/04/compatto-logo-footer.svg" alt="">
+
+
+<p class="w-100 my-1">Stay Inspired with Compatto</p>
+<form action="" method="post" class="w-100">
+    <input type="email" placeholder="Enter Your Email" class="mb-2 w-100 rounded-2 border-0"><br>
+<span class=" mb-2"> <input type="checkbox" name="form_fields[field_9c5cd99]" id="form-field-field_9c5cd99" class="elementor-field elementor-size-sm  elementor-acceptance-field" required="required"> <label for="form-field-field_9c5cd99"><span style="color:#2E221C;font-size:14px;font-weight:400">I agree with the <a style="color:#2E221C;font-weight:500" href="/privacy-policy/">Privacy Policy</a> of compatto.gr</span></label> </span>
+ <br><button class="foot-btn w-100 my-2 rounded-2">Subscribe</button>
+
+</form>
+</div>
+</div>
+<div class="foot-lists pe-5">
+    <h2 class="fs-6 fw-bold g-2 " >Menu</h2>
+    <ul class="ps-0">
+        <li class="list-unstyled"><a href="">who we are</a></li>
+        <li class="list-unstyled"><a href="">Our services</a></li>
+        <li class="list-unstyled"><a href="">Find your style</a></li>
+        <li class="list-unstyled"><a href="">Our projects</a></li>
+        <li class="list-unstyled"><a href="">Blog</a></li>
+        <li class="list-unstyled"><a href="">Contact us</a></li>
+    </ul>
+</div>
+<div class="foot-lists pe-5">
+    <h2 class="fs-6 fw-bold g-2 ">Legel</h2>
+    <ul >
+        <li class="list-unstyled"><a href="">Terms of Use</a></li>
+        <li class="list-unstyled "><a href="">Privacy Policy</a></li>
+        <li class="list-unstyled"><a href="">Cookies Policy</a></li>
+        
+    </ul>
+</div>
+<div class="foot-lists pe-4 w-25">
+    <h2 class="fs-6 fw-bold  ">Contact Information</h2>
+    <ul class="ps-0">
+        <li class="list-unstyled"> <a href=""><span class="icon2 fw-normal "><svg aria-hidden="true" class="e-font-icon-svg e-fas-map-marker-alt" viewBox="0 0 384 512" xmlns="http://www.w3.org/2000/svg"><path d="M172.268 501.67C26.97 291.031 0 269.413 0 192 0 85.961 85.961 0 192 0s192 85.961 192 192c0 77.413-26.97 99.031-172.268 309.67-9.535 13.774-29.93 13.773-39.464 0zM192 272c44.183 0 80-35.817 80-80s-35.817-80-80-80-80 35.817-80 80 35.817 80 80 80z"></path></svg>Grammou 71, 15124,<br> Athens, Greece</span></a></li>
+        <li class="list-unstyled"> <a href="tel:+30 210 699 6846"><span class="icon2 fw-normal "><svg aria-hidden="true" class="e-font-icon-svg e-fas-phone-alt" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg"><path d="M497.39 361.8l-112-48a24 24 0 0 0-28 6.9l-49.6 60.6A370.66 370.66 0 0 1 130.6 204.11l60.6-49.6a23.94 23.94 0 0 0 6.9-28l-48-112A24.16 24.16 0 0 0 122.6.61l-104 24A24 24 0 0 0 0 48c0 256.5 207.9 464 464 464a24 24 0 0 0 23.4-18.6l24-104a24.29 24.29 0 0 0-14.01-27.6z"></path></svg>+30 210 699 6846</span></a></li>
+        <li class="list-unstyled"> <a href="mailto:contact@compatto.gr"><span class="icon2 fw-normal "><svg aria-hidden="true" class="e-font-icon-svg e-fas-envelope" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg"><path d="M502.3 190.8c3.9-3.1 9.7-.2 9.7 4.7V400c0 26.5-21.5 48-48 48H48c-26.5 0-48-21.5-48-48V195.6c0-5 5.7-7.8 9.7-4.7 22.4 17.4 52.1 39.5 154.1 113.6 21.1 15.4 56.7 47.8 92.2 47.6 35.7.3 72-32.8 92.3-47.6 102-74.1 131.6-96.3 154-113.7zM256 320c23.2.4 56.6-29.2 73.4-41.4 132.7-96.3 142.8-104.7 173.4-128.7 5.8-4.5 9.2-11.5 9.2-18.9v-19c0-26.5-21.5-48-48-48H48C21.5 64 0 85.5 0 112v19c0 7.4 3.4 14.3 9.2 18.9 30.6 23.9 40.7 32.4 173.4 128.7 16.8 12.2 50.2 41.8 73.4 41.4z"></path></svg>contact@compatto.gr</span></a></li>
+        
+    </ul>
+</div>
+
+
+
+
+
+
+
+
+
+        </footer>
+
+
+
+
+        <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+            integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+            crossorigin="anonymous"></script>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js"
+            integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y"
+            crossorigin="anonymous"></script>
+
+
+    </body>
+
+</html>
